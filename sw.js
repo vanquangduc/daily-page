@@ -1,5 +1,5 @@
 // tự sinh bởi pwa.py
-const PREFIX = "my2027-", CACHE = PREFIX + "8b1886936b7d", FONTS = PREFIX + "fonts";
+const PREFIX = "my2027-", CACHE = PREFIX + "12ea60b1295a", FONTS = PREFIX + "fonts";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
 self.addEventListener("install", e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting())));
